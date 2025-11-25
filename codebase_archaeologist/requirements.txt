@@ -1,0 +1,7 @@
+google-generativeai
+rich
+networkx
+gitpython
+pytest
+python-dotenv
+matplotlib
